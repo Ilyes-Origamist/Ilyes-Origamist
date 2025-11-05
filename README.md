@@ -5,19 +5,18 @@
 📍 Based in Paris, France  
 
 ---
-
 ### 🔭 About me
-- Working on **image classification using CNN** and its implementation on a **Raspberry Pi 5**  
-- Passionate about **hardware–software co-design** and **robotic perception**  
-- Looking to collaborate on **ROS2**, **PX4**, and **embedded AI** projects  
+💻 Control Engineer focused on **Embedded systems, Robotics, & vision**  
+🤖 Working on **image classification with CNN** on **Raspberry Pi 5**  
+⚡ Passionate about **hardware–software co-design**, **robotic perception**, and **autonomous systems**  
+🧩 Experienced with `.cpp`, `.hpp`, `.py`, `.bash`, `.m`, `.slx`, `.ino`, and looking to collaborate on **ROS2**, **PX4**, and **embedded AI** projects  
+🌍 Interested in **UAVs**, **aerospace robotics**, and cutting-edge **robotics applications** — reach me at [LinkedIn](https://www.linkedin.com/in/ilyes-chaabeni-815088248) or **chaabeni.ilyes2002@gmail.com**
 
 ---
 
-### 🧠 Bio
-- 💻 Embedded & Robotics Engineer — focused on **control, vision & simulation**  
-- 🧩 Experienced with: `.cpp`, `.py`, `.bash`, `.m`, `.slx`, `.ino`,   
-- 🌍 Interested in **autonomous systems**, **UAVs**, and **aerospace robotics**  
-- ✉️ Reach me on [LinkedIn](https://www.linkedin.com/in/ilyes-chaabeni-815088248) or at **chaabeni.ilyes2002@gmail.com**  
+### 🧪 Research & Publication
+🛰️ **Co-author of [“GLWOA-RRT*, a nature-inspired motion planning approach”](https://doi.org/10.1016/j.swevo.2025.102062)** — implementation available in [🔗 ROS GLWOA-RRT* Global Planner Repository](https://github.com/Ilyes-Origamist/glwoa_rrtstar_planner)  
+  Focused on optimizing search-based planning algorithms for embedded robotic navigation.  
 
 ---
 
@@ -25,23 +24,17 @@
 🧠 C++ / Python / Bash  
 🤖 ROS / ROS2 / PX4 / Gazebo  
 📡 Embedded Linux / Raspberry Pi / Jetson Nano / ESP32  
-💾 KiCad / I2C / SPI / UART  
 📈 MATLAB / Simulink  
-
----
-
-### 🧪 Research & Publications
-- 🛰️ **Co-author of [“GLWOA-RRT*, a nature-inspired motion planning approach”](https://doi.org/10.1016/j.swevo.2025.102062)** — implementation available in [🔗 ROS GLWOA-RRT* Global Planner Repository](https://github.com/Ilyes-Origamist/glwoa_rrtstar_planner)  
-  Focused on optimizing search-based planning algorithms for embedded robotic navigation.  
+💾 KiCad / I2C / SPI / UART  
 
 ---
 
 ### 🧩 Projects  
 - 🚀 **[ROS GLWOA-RRT* Global Planner](https://github.com/Ilyes-Origamist/glwoa_rrtstar_planner)** — Time and memory-efficient implementation of a state-of-the-art global path planning algorithm [[📄 Article]](https://doi.org/10.1016/j.swevo.2025.102062)  
-- ⚙️ **Modified Pure Pursuit Controller** — Path-tracking method combining Pure Pursuit and nonlinear control for robust motion (Gazebo + ROS)  
-- 🧠 **Image Processing Simulation** — Depth perception with Intel RealSense D435 simulated in Gazebo and processed in real-time using OpenCV  
+- ⚙️ **[Modified Pure Pursuit Controller](https://github.com/Ilyes-Origamist/modified_pure_pursuit_ros)** — Path-tracking method combining Pure Pursuit and nonlinear control for robust motion (Gazebo + ROS)  
+- 🧠 **Image Processing Simulation** — Image thinning and 3D projection (point cloud) using depth camera Intel RealSense D435 simulated in Gazebo and processed in real-time using OpenCV  
 - 🤖 **Eurobot 2024** — Autonomous robot for competition with SLAM, navigation, and perception modules (ROS + LiDAR)  
-- 💾 **RFID PCB Design** — Custom RFID developpement board (PN5180, Atmega32u4) with I2C/SPI interfaces, designed using KiCad [[📄 Project]](https://www.pcbway.com/project/shareproject/RFID_Development_Board_b9057248.html)  
+- 💾 **[RFID PCB Design](https://www.pcbway.com/project/shareproject/RFID_Development_Board_b9057248.html)** — Custom RFID developpement board (PN5180, Atmega32u4) with I2C/SPI interfaces, designed using KiCad  
 
 ---
 
